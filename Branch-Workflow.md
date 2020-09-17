@@ -15,6 +15,14 @@
 
 *(Another option is to use the console command `git pull origin master` from within `your-branch-name`. This pulls from master and attempts to merge directly on your branch.)*
 
+### Linting:
+
+While Travis CI will run a build test on your code after you submit a pull request, you can also run your own linting test before pushing by using the following command: 
+
+`npm test` 
+
+This will run the ESLint test on your code base and allow you to fix any errors before doing your final commit & push to the remote repository.
+
 ### Creating a Pull Request:
 * To push your branch to github, use the console command `git push origin your-branch-name`.
 * On the main repo page on GitHub, click "Compare & Pull Request".
